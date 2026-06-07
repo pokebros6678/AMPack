@@ -1,0 +1,5 @@
+[
+  {"version":1},
+  {"ingredient":{"id":"minecraft:enchanted_book","components":{"minecraft:stored_enchantments":{"levels":{"create_sa:chunk_eater":11}}}},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"cataclysm:royal_draugr_spawn_egg"},"type":"item_stack","bookmarkType":"INGREDIENT"}
+]

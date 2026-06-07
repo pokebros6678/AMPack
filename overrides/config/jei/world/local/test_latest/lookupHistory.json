@@ -1,0 +1,18 @@
+[
+  {"version":1},
+  {"ingredient":{"id":"stellaris:rocket_nose_cone"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"stellaris:rocket_launch_pad"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"stellaris:rover"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"betterend:thallasium_shovel_head"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"betterend:terminite_anvil"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"minecraft:rotten_flesh","components":{"minecraft:custom_model_data":90001,"minecraft:custom_data":{"stellarity.special_item":"enderman_flesh"},"minecraft:item_name":"{\"color\":\"white\",\"fallback\":\"Enderman Flesh\",\"translate\":\"stellarity.items.food.enderman_flesh\"}","minecraft:food":{"eat_seconds":1.5,"effects":[{"effect":{"id":"minecraft:hunger","show_icon":true,"amplifier":72},"probability":0.8}],"nutrition":4,"saturation":0.8},"minecraft:lore":["{\"color\":\"#EEEEEE\",\"extra\":[{\"color\":\"#587653\",\"italic\":false,\"text\":\" 🍖\"},\" \",{\"color\":\"#EEEEEE\",\"italic\":false,\"text\":\"0.8\"},{\"color\":\"#FFDE4C\",\"italic\":false,\"text\":\" 🍖\"}],\"italic\":false,\"text\":\"4\"}","\"\"","{\"color\":\"#CC26FF\",\"italic\":true,\"translate\":\"Stellarity\"}"]}},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"betterend:thallasium_raw"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"minecraft:glowstone_dust","components":{"minecraft:custom_model_data":90000,"minecraft:custom_data":{"stellarity.special_item":"starlight_soot"},"minecraft:item_name":"{\"fallback\":\"Starlight Soot\",\"translate\":\"stellarity.items.materials.starlight_soot\"}","minecraft:lore":["\"\"","{\"color\":\"#EEEEEE\",\"fallback\":\"Toss it into a Cauldron with water\",\"italic\":false,\"translate\":\"stellarity.items.materials.starlight_soot.description.1\"}","{\"color\":\"#EEEEEE\",\"fallback\":\"to allow for temporary item transmutation\",\"italic\":false,\"translate\":\"stellarity.items.materials.starlight_soot.description.2\"}","\"\"","{\"color\":\"#EEEEEE\",\"fallback\":\"\u0027May contain Fairy\u0027\",\"italic\":true,\"translate\":\"stellarity.items.materials.starlight_soot.flavor_text\"}","\"\"","{\"color\":\"#CC26FF\",\"italic\":true,\"translate\":\"Stellarity\"}"]}},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"draconicevolution:wyvern_core"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"draconicevolution:energy_core"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"draconicevolution:awakened_draconium_block"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"draconicevolution:draconium_ingot"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"draconicevolution:draconium_block"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"betterend:thallasium_pickaxe_head"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"betterend:thallasium_ingot"},"type":"item_stack","bookmarkType":"INGREDIENT"}
+]

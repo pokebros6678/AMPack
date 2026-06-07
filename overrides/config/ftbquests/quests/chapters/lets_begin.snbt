@@ -1,0 +1,69 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "lets_begin"
+	group: "7818D94B9AFA4477"
+	id: "0926227A6842B247"
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			id: "330BB7576786EB22"
+			rewards: [
+				{
+					id: "4EB32B4A4F924DD8"
+					item: {
+						count: 1
+						id: "minecraft:dragon_egg"
+					}
+					type: "item"
+				}
+				{
+					id: "3A2410F3E817D65D"
+					item: {
+						count: 1
+						id: "minecraft:dragon_head"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				entity: "minecraft:ender_dragon"
+				icon: {
+					components: {
+						"ftbquests:icon": "ftblibrary:textures/faces/minecraft/ender_dragon.png"
+					}
+					id: "ftbquests:custom_icon"
+				}
+				id: "2573B5943EC7D31F"
+				tags: ["last_step"]
+				type: "kill"
+				value: 2L
+			}]
+			x: -9.5d
+			y: -2.5d
+		}
+		{
+			id: "150E497C6E2EDCC6"
+			rewards: [{
+				id: "2D7018B0EFEC8F9E"
+				item: {
+					count: 1
+					id: "minecraft:oak_wood"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				entity: "minecraft:enderman"
+				icon: {
+					id: "twilightforest:hollow_oak_log"
+				}
+				id: "4DACFB4A0531796A"
+				type: "kill"
+				value: 100L
+			}]
+			x: -6.0d
+			y: -3.5d
+		}
+	]
+}

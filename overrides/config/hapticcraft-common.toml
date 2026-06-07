@@ -1,0 +1,188 @@
+#Master intensity for all haptic feedback
+# Default: 1.0
+# Range: 0.2 ~ 2.0
+masterIntensity = 1.0
+
+[environment]
+	#Enable haptic feedback for landing
+	landingEnabled = true
+	#Landing haptic intensity
+	# Default: 1.0
+	# Range: 0.0 ~ 2.0
+	landingIntensity = 1.0
+	#Enable haptic feedback for rain
+	rainEnabled = true
+	#Rain haptic intensity
+	# Default: 1.0
+	# Range: 0.0 ~ 2.0
+	rainIntensity = 1.0
+	#Enable haptic feedback for Freeze
+	freezeEnabled = true
+	#Freeze haptic intensity
+	# Default: 1.0
+	# Range: 0.0 ~ 2.0
+	freezeIntensity = 1.0
+
+[movement]
+	#Enable haptic feedback for diving into water
+	diveEnabled = true
+	#Dive haptic intensity
+	# Default: 1.0
+	# Range: 0.0 ~ 2.0
+	diveIntensity = 1.0
+	#Enable haptic feedback for swimming
+	swimEnabled = true
+	#Swim haptic intensity
+	# Default: 1.0
+	# Range: 0.0 ~ 2.0
+	swimIntensity = 1.0
+	#Enable haptic feedback for flying
+	flyEnabled = true
+	#fly haptic intensity
+	# Default: 1.0
+	# Range: 0.0 ~ 2.0
+	flyIntensity = 1.0
+
+[actions]
+	#Enable haptic feedback for mining finish
+	miningEnabled = true
+	#Mining finish haptic intensity
+	# Default: 1.0
+	# Range: 0.0 ~ 2.0
+	miningIntensity = 1.0
+	#Enable haptic feedback for attack
+	attackEnabled = true
+	#Attack haptic intensity
+	# Default: 1.0
+	# Range: 0.0 ~ 2.0
+	attackIntensity = 1.0
+	#Enable haptic feedback for bow draw
+	bowDrawEnabled = true
+	#Bow draw haptic intensity
+	# Default: 1.0
+	# Range: 0.0 ~ 2.0
+	bowDrawIntensity = 1.0
+
+[combat]
+	#Enable haptic feedback for melee hits
+	meleeHitEnabled = true
+	#Melee hit haptic intensity
+	# Default: 1.0
+	# Range: 0.0 ~ 2.0
+	meleeHitIntensity = 1.0
+	#Enable haptic feedback for melee block
+	meleeBlockEnabled = true
+	#Melee block haptic intensity
+	# Default: 1.0
+	# Range: 0.0 ~ 2.0
+	meleeBlockIntensity = 1.0
+	#Enable haptic feedback for projectile hits
+	projectileHitEnabled = true
+	#Projectile hit haptic intensity
+	# Default: 1.0
+	# Range: 0.0 ~ 2.0
+	projectileHitIntensity = 1.0
+	#Enable haptic feedback for projectile block
+	projectileBlockEnabled = true
+	#Projectile block haptic intensity
+	# Default: 1.0
+	# Range: 0.0 ~ 2.0
+	projectileBlockIntensity = 1.0
+	#Enable haptic feedback for explosion hits
+	explosionHitEnabled = true
+	#Explosion hit haptic intensity
+	# Default: 1.0
+	# Range: 0.0 ~ 2.0
+	explosionHitIntensity = 1.0
+	#Enable haptic feedback for death
+	deathEnabled = true
+	#Death haptic intensity
+	# Default: 1.0
+	# Range: 0.0 ~ 2.0
+	deathIntensity = 1.0
+
+[inventory]
+	#Enable haptic feedback for using blocks/items
+	useBlockEnabled = true
+	#Use block/item haptic intensity
+	# Default: 1.0
+	# Range: 0.0 ~ 2.0
+	useBlockIntensity = 1.0
+	#Enable haptic feedback for dropping items
+	dropItemEnabled = true
+	#Drop item haptic intensity
+	# Default: 1.0
+	# Range: 0.0 ~ 2.0
+	dropItemIntensity = 1.0
+	#Enable haptic feedback for item swap
+	swapEnabled = true
+	#Item swap haptic intensity
+	# Default: 1.0
+	# Range: 0.0 ~ 2.0
+	swapIntensity = 1.0
+	#Enable haptic feedback for equipment
+	equipEnabled = true
+	#Equipment haptic intensity
+	# Default: 1.0
+	# Range: 0.0 ~ 2.0
+	equipIntensity = 1.0
+	#Enable haptic feedback for inventory changes
+	inventoryChangeEnabled = true
+	#Inventory change haptic intensity
+	# Default: 1.0
+	# Range: 0.0 ~ 2.0
+	inventoryChangeIntensity = 1.0
+
+[eating]
+	#Enable haptic feedback for eating
+	eatEnabled = true
+	#Eating haptic intensity
+	# Default: 1.0
+	# Range: 0.0 ~ 2.0
+	eatIntensity = 1.0
+	#Enable haptic feedback for experience pickup
+	xpPickupEnabled = true
+	#Experience pickup haptic intensity
+	# Default: 1.0
+	# Range: 0.0 ~ 2.0
+	xpPickupIntensity = 1.0
+
+[mount]
+	#Enable haptic feedback for mounting
+	mountEnabled = true
+	#Mount haptic intensity
+	# Default: 1.0
+	# Range: 0.0 ~ 2.0
+	mountIntensity = 1.0
+	#Enable haptic feedback for mounted movement
+	mountMoveEnabled = true
+	#Mount move haptic intensity
+	# Default: 1.0
+	# Range: 0.0 ~ 2.0
+	mountMoveIntensity = 1.0
+	#Enable haptic feedback for mounted landing
+	mountLandingEnabled = true
+	#Mount landing haptic intensity
+	# Default: 1.0
+	# Range: 0.0 ~ 2.0
+	mountLandingIntensity = 1.0
+
+[effects]
+	#Enable haptic feedback for healing
+	healEnabled = true
+	#Heal haptic intensity
+	# Default: 1.0
+	# Range: 0.0 ~ 2.0
+	healIntensity = 1.0
+	#Enable haptic feedback for taking damage
+	damageEnabled = true
+	#Damage haptic intensity
+	# Default: 1.0
+	# Range: 0.0 ~ 2.0
+	damageIntensity = 1.0
+	#Enable haptic feedback for burn effect
+	burnEnabled = true
+	#Burn haptic intensity
+	# Default: 1.0
+	# Range: 0.0 ~ 2.0
+	burnIntensity = 1.0
